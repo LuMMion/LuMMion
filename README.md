@@ -18,4 +18,4 @@ Python • SQL • Power BI • Pandas • Scikit-learn • Machine Learning
 
 ## 📫 Contato
 
-LinkedIn: www.linkedin.com/in/lucilene-martins-mion-86569056
+LinkedIn: [Lucilene Martins Mion](SEU_LINK)
