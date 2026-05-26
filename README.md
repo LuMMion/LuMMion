@@ -6,10 +6,10 @@
 
 ## 🚀 Projetos em destaque
 
-- 📈 Marketing Analytics ML  
+- [📈 Marketing Analytics ML](LINK)
   Análise de campanhas de marketing com Power BI e Machine Learning para previsão de conversão.
 
-- 🏥 Análise de Faltas Médicas  
+- [🏥 Análise de Faltas Médicas](LINK)
   Projeto de análise preditiva utilizando Machine Learning.
 
 ## 🛠️ Tecnologias
