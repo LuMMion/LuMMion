@@ -2,6 +2,9 @@
 
 🎯 Analista de Dados  
 🐍 Python | SQL | Power BI | Machine Learning  
+
+📈 Em evolução contínua na área de dados, com foco em análise, visualização e modelagem preditiva.
+
 📊 Projetos focados em análise de dados, visualização e modelagem preditiva.
 
 ## 🚀 Projetos em destaque
