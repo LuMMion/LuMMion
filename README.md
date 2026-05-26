@@ -9,11 +9,12 @@
 
 ## 🚀 Projetos em destaque
 
-- [📈 Marketing Analytics ML](LINK)
-  Análise de campanhas de marketing com Power BI e Machine Learning para previsão de conversão.
+📈 [Marketing Analytics ML](https://github.com/LuMMion/marketing-analytics-ml)
+Análise de campanhas de marketing com Power BI e Machine Learning para previsão de conversão.
 
-- [🏥 Análise de Faltas Médicas](LINK)
-  Projeto de análise preditiva utilizando Machine Learning.
+🏥 [Análise de Faltas Médicas](https://github.com/LuMMion/medical-no-show-analysis)
+ Projeto de análise preditiva utilizando Machine Learning.
+ 
 
 ## 🛠️ Tecnologias
 
