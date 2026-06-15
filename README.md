@@ -9,6 +9,9 @@
 
 ## 🚀 Projetos em destaque
 
+📊 [Forecasting de Faturamento](LINK_DO_REPOSITORIO)
+Projeto de previsão de faturamento utilizando Regressão Linear, Prophet e ARIMA, com foco em análise crítica, interpretabilidade e tomada de decisão baseada em dados.
+
 📈 [Marketing Analytics ML](https://github.com/LuMMion/marketing-analytics-ml)
 Análise de campanhas de marketing com Power BI e Machine Learning para previsão de conversão.
 
