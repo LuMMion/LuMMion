@@ -14,6 +14,7 @@ Analista de Dados | CRM Analytics | IA Aplicada | Generative AI
 ## 🚀 Projetos em destaque
 
 🤖 IA Analytics Assistant
+
 Desenvolvendo soluções de Analytics e Inteligência Artificial para transformar dados em decisões de negócio.
 Assistente inteligente para análise de indicadores de negócio utilizando IA Generativa, Function Calling, SQL Server, Streamlit e Power BI.
 
