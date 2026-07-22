@@ -1,13 +1,20 @@
-# Olá, eu sou a Lucilene 👋
+# Olá, eu sou a Lucilene Martins 👋
 
-🎯 Analista de Dados  
-🐍 Python | SQL | Power BI | Machine Learning  
+Analista de Dados | CRM Analytics | IA Aplicada | Generative AI
 
-📈 Em evolução contínua na área de dados, com foco em análise, visualização e modelagem preditiva.
+## Áreas de atuação
 
-📊 Projetos focados em análise de dados, visualização e modelagem preditiva.
+📊 Analytics
+🤖 Inteligência Artificial Generativa
+🗄️ Data Warehouse
+📈 Forecasting
+📣 CRM Analytics
+📉 Business Intelligence
 
 ## 🚀 Projetos em destaque
+
+🤖 IA Analytics Assistant
+Assistente inteligente para análise de indicadores de negócio utilizando IA Generativa, Function Calling, SQL Server, Streamlit e Power BI.
 
 📊 [Forecasting de Faturamento](https://github.com/LuMMion/forecasting-faturamento)
 Projeto de previsão de faturamento utilizando Regressão Linear, Prophet e ARIMA, com foco em análise crítica, interpretabilidade e tomada de decisão baseada em dados.
