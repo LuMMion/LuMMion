@@ -16,7 +16,7 @@ Analista de Dados | CRM Analytics | IA Aplicada | Generative AI
 🤖 IA Analytics Assistant
 
 Desenvolvendo soluções de Analytics e Inteligência Artificial para transformar dados em decisões de negócio.
-Assistente inteligente para análise de indicadores de negócio utilizando IA Generativa, Function Calling, SQL Server, Streamlit e Power BI.
+Projeto de um assistente inteligente para análise de indicadores de negócio utilizando IA Generativa, Function Calling, SQL Server, Streamlit e Power BI.
 
 📊 [Forecasting de Faturamento](https://github.com/LuMMion/forecasting-faturamento)
 Projeto de previsão de faturamento utilizando Regressão Linear, Prophet e ARIMA, com foco em análise crítica, interpretabilidade e tomada de decisão baseada em dados.
